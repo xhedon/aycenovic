@@ -1,60 +1,197 @@
 <!doctype html><html lang="tr"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#E4E8EE">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#eef1f5">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Aycenovic">
+<link rel="apple-touch-icon" href="icon.png"><link rel="icon" href="icon.png">
 <title>AYCENOVIC · İstanbul Sanat Fuarı 2026</title>
-<meta name="description" content="Aycenovic · DenizBank VII. IAAF İstanbul Sanat Fuarı, Stand LA5-C. Fuardaki eserler.">
-<meta property="og:title" content="AYCENOVIC · İstanbul Sanat Fuarı 2026">
-<meta property="og:image" content="img/liberty-01.jpg">
+<meta name="description" content="Aycenovic · DenizBank VII. IAAF İstanbul Sanat Fuarı, Stand LA5-C. Fuardaki eserler, sanatçı ve iletişim.">
+<meta property="og:title" content="AYCENOVIC · İstanbul Sanat Fuarı 2026"><meta property="og:image" content="img/liberty-01.jpg">
 <style>
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+:root{--ink:#1a1a1a;--soft:#4a4f57;--mute:#7c818a;--red:#d4202a;--line:rgba(26,26,26,.12);--card:rgba(255,255,255,.58);
+  --sh:drop-shadow(0 7px 10px rgba(40,48,60,.26)) drop-shadow(0 1px 2px rgba(40,48,60,.2))}
+html{background:#e4e8ed;-webkit-text-size-adjust:100%}
+body{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue","Segoe UI",Roboto,sans-serif;font-weight:300;color:var(--ink);
+  min-height:100svh;background-color:#e4e8ed;background-attachment:fixed;background-image:
+  radial-gradient(56% 46% at 16% 10%,#fafbfd 0%,rgba(228,232,237,0) 60%),
+  radial-gradient(50% 42% at 90% 14%,#f1f4f8 0%,rgba(228,232,237,0) 56%),
+  radial-gradient(62% 56% at 86% 98%,#cfd6e1 0%,rgba(228,232,237,0) 60%),
+  radial-gradient(56% 50% at 6% 94%,#d5dbe4 0%,rgba(228,232,237,0) 58%),
+  linear-gradient(180deg,#f3f5f9 0%,#e8ecf1 40%,#e2e6ec 72%,#dbe0e8 100%)}
+button,a{font:inherit;color:inherit}
+button{background:none;border:0;cursor:pointer}
+a{text-decoration:none}
+#app{max-width:520px;margin:0 auto;padding:0 18px calc(96px + env(safe-area-inset-bottom))}
+.view{animation:in .32s ease both}
+@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.view{animation:none}}
+.dots{display:inline-flex;gap:8px}
+.dots i{width:11px;height:11px;border-radius:50%;background:var(--red);display:block}
 
-* { box-sizing: border-box; margin: 0; padding: 0 }
-html { background: #E4E8EE; -webkit-text-size-adjust: 100% }
-body { font-family: 'Avenir Next', 'Avenir', 'Helvetica Neue', 'Segoe UI', Roboto, sans-serif; font-weight: 400;
-       color: #1a1a1a; background: #E4E8EE; max-width: 560px; margin: 0 auto; padding: 0 24px 56px }
-header { min-height: min(86svh, 760px); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 48px 0 }
-header img { width: 100%; height: auto; filter: drop-shadow(0 6px 9px rgba(40,48,60,.26)) }
-h1 { font-weight: 400; font-size: 19px; letter-spacing: .55em; padding-left: .55em; margin-top: 44px }
-.dots { display: flex; gap: 10px; justify-content: center; margin-top: 18px }
-.dots i { width: 10px; height: 10px; border-radius: 50%; background: #d4202a; display: block }
-.fuar { margin-top: 30px; font-size: 11px; letter-spacing: .16em; line-height: 2; color: #33363b; text-transform: uppercase }
-.fuar em { font-style: normal; color: #d4202a; font-weight: 500; letter-spacing: .24em }
-.down { margin-top: 38px; font-size: 10px; letter-spacing: .3em; color: #6a6f77; text-decoration: none; padding: 12px }
-section { padding: 36px 0 }
-h2 { font-weight: 400; font-size: 12px; letter-spacing: .5em; text-align: center; color: #33363b; margin-bottom: 26px }
-h2:before, h2:after { content: ''; display: inline-block; width: 34px; height: 1px; background: #9aa0a8; vertical-align: middle; margin: 0 14px 0 0 }
-h2:after { margin: 0 0 0 calc(14px - .5em) }
-.bio p { font-size: 14.5px; line-height: 1.85; letter-spacing: .01em; color: #2c2f34; margin-bottom: 14px; text-align: center }
-figure { padding: 44px 0 }
-figure img { display: block; max-width: 100%; max-height: min(74svh, 640px); width: auto; height: auto; margin: 0 auto; filter: drop-shadow(0 6px 9px rgba(40,48,60,.26)) }
-figure.w img { width: 100% }
-figcaption { margin-top: 22px; font-size: 12px; line-height: 1.75; letter-spacing: .06em; color: #2a2d31 }
-figcaption b { display: block; font-weight: 500; letter-spacing: .22em; color: #1a1a1a; font-size: 12.5px; margin-bottom: 2px }
-.links { display: flex; flex-direction: column; gap: 12px; padding-top: 8px }
-.links a { display: flex; align-items: center; justify-content: center; min-height: 54px; border: 1px solid #1a1a1a; color: #1a1a1a;
-           text-decoration: none; font-size: 12px; letter-spacing: .28em; padding-left: .28em; text-transform: uppercase; background: transparent }
-.links a.k { background: #1a1a1a; color: #E4E8EE }
-.links a:active { opacity: .6 }
-.links small { display: block; text-align: center; margin-top: 10px; font-size: 12px; letter-spacing: .08em; color: #33363b }
-.links small a { all: unset; color: inherit; border-bottom: 1px solid #9aa0a8 }
-footer { text-align: center; padding-top: 44px; font-size: 11px; letter-spacing: .4em; padding-left: .4em; color: #33363b }
+/* üst çubuk */
+.bar{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;height:56px;margin:0 -18px;padding:0 10px;
+  background:rgba(236,239,244,.78);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.bar h2{font-weight:400;font-size:13px;letter-spacing:.34em;padding-left:.34em;text-transform:uppercase}
+.bar button,.bar span.sp{width:44px;height:44px;display:grid;place-items:center}
+.bar svg{width:22px;height:22px}
 
+/* ana ekran */
+.home{padding-top:max(44px,env(safe-area-inset-top))}
+.logo{text-align:center;padding:26px 0 30px}
+.logo h1{font-weight:300;font-size:clamp(24px,8.2vw,36px);letter-spacing:.5em;padding-left:.5em;color:rgba(26,26,26,.55);margin-top:22px;line-height:1}
+.logo p{margin-top:12px;font-size:11px;letter-spacing:.55em;padding-left:.55em;color:rgba(26,26,26,.45)}
+.fuar{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:16px;background:var(--card);border:1px solid rgba(255,255,255,.7)}
+.fuar .st{flex:none;text-align:center;padding-right:14px;border-right:1px solid var(--line)}
+.fuar .st small{display:block;font-size:9px;letter-spacing:.24em;color:var(--mute)}
+.fuar .st b{display:block;font-weight:500;font-size:17px;letter-spacing:.08em;color:var(--red);margin-top:2px}
+.fuar .tx{font-size:12px;line-height:1.55;color:var(--soft)}
+.fuar .tx b{display:block;font-weight:500;color:var(--ink);font-size:12.5px}
+.hero{display:block;width:100%;margin:26px 0 8px;padding:26px 30px 18px;border-radius:22px;background:var(--card);border:1px solid rgba(255,255,255,.7);text-align:left}
+.hero img{display:block;width:100%;height:auto;filter:var(--sh)}
+.hero .row{display:flex;justify-content:space-between;align-items:center;margin-top:20px}
+.hero .row b{font-weight:500;font-size:13px;letter-spacing:.24em}
+.hero .row span{font-size:12px;color:var(--mute);letter-spacing:.06em}
+.menu{display:grid;gap:10px;margin-top:14px}
+.menu a,.menu button{display:flex;align-items:center;gap:14px;width:100%;min-height:62px;padding:0 16px;border-radius:16px;background:var(--card);
+  border:1px solid rgba(255,255,255,.7);text-align:left;transition:transform .12s,background .12s}
+.menu a:active,.menu button:active,.card:active,.hero:active,.btn:active{transform:scale(.98);background:rgba(255,255,255,.85)}
+.menu .ic{flex:none;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:#fff}
+.menu .ic svg{width:19px;height:19px}
+.menu .tt{flex:1}
+.menu .tt b{display:block;font-weight:500;font-size:13px;letter-spacing:.2em;text-transform:uppercase}
+.menu .tt small{display:block;font-size:12px;color:var(--mute);margin-top:2px;letter-spacing:.02em}
+.menu .go{color:var(--mute);font-size:18px}
+.menu .pri{background:var(--ink);border-color:var(--ink);color:#eef1f5}
+.menu .pri .ic{background:rgba(255,255,255,.14)}
+.menu .pri .tt small,.menu .pri .go{color:rgba(238,241,245,.6)}
+.menu .pri:active{background:#000}
+
+/* eserler */
+.chips{display:flex;gap:8px;overflow-x:auto;margin:14px -18px 4px;padding:2px 18px 10px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chips button{flex:none;height:36px;padding:0 16px;border-radius:18px;border:1px solid var(--line);font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;font-weight:400;background:rgba(255,255,255,.4)}
+.chips button[aria-pressed=true]{background:var(--ink);color:#eef1f5;border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.card{display:flex;flex-direction:column;border-radius:16px;background:var(--card);border:1px solid rgba(255,255,255,.7);padding:14px 12px 12px;text-align:left;transition:transform .12s,background .12s}
+.card .im{aspect-ratio:1;display:grid;place-items:center}
+.card img{max-width:100%;max-height:100%;width:auto;height:auto;filter:drop-shadow(0 4px 6px rgba(40,48,60,.26))}
+.card b{display:block;margin-top:12px;font-weight:500;font-size:11.5px;letter-spacing:.2em}
+.card small{display:block;margin-top:3px;font-size:11.5px;color:var(--mute)}
+.say{font-size:12px;color:var(--mute);letter-spacing:.06em;margin:2px 2px 12px}
+
+/* eser detayı */
+.det .im{min-height:44svh;display:grid;place-items:center;padding:30px 8px 26px;touch-action:pan-y}
+.det .im img{max-width:100%;max-height:56svh;width:auto;height:auto;filter:var(--sh)}
+.det .info{border-radius:20px;background:var(--card);border:1px solid rgba(255,255,255,.7);padding:20px 18px}
+.det h3{font-weight:500;font-size:16px;letter-spacing:.26em}
+.det dl{margin-top:14px;display:grid;grid-template-columns:auto 1fr;gap:9px 18px;font-size:13.5px}
+.det dt{color:var(--mute);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;padding-top:3px}
+.det dd{color:var(--ink)}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:54px;border-radius:16px;font-weight:400;font-size:12px;letter-spacing:.24em;text-transform:uppercase;transition:transform .12s}
+.btn.k{background:var(--ink);color:#eef1f5;margin-top:16px}
+.btn svg{width:18px;height:18px}
+.nav{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;margin-top:12px}
+.nav button{min-height:50px;border-radius:16px;border:1px solid var(--line);font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;background:rgba(255,255,255,.4)}
+.nav button:disabled{opacity:.3}
+.nav span{font-size:12px;color:var(--mute);letter-spacing:.1em;padding:0 6px}
+
+/* sanatçı + iletişim */
+.txt{padding:26px 4px 8px}
+.txt .hd{text-align:center;margin-bottom:26px}
+.txt .hd h3{font-weight:300;font-size:20px;letter-spacing:.5em;padding-left:.5em;color:rgba(26,26,26,.6);margin-top:18px}
+.txt p{font-size:15.5px;line-height:1.8;color:#2c2f34;margin-bottom:16px;font-weight:400}
+
+/* alt sekmeler */
+.tabs{position:fixed;left:0;right:0;bottom:0;z-index:10;background:rgba(240,243,247,.86);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+.tabs div{max-width:520px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr)}
+.tabs a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;height:64px;color:var(--mute);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:400;position:relative}
+.tabs svg{width:23px;height:23px}
+.tabs a[aria-current=page]{color:var(--ink)}
+.tabs a[aria-current=page]:before{content:"";position:absolute;top:7px;width:5px;height:5px;border-radius:50%;background:var(--red);transform:translateX(17px)}
+:focus-visible{outline:2px solid var(--red);outline-offset:2px}
 </style></head><body>
-<header><img src="img/liberty-03.jpg" alt="Liberty 03" width="1000" height="404"><h1>AYCENOVIC</h1><span class="dots"><i></i><i></i><i></i></span><p class="fuar">DenizBank VII. IAAF İstanbul Sanat Fuarı<br>2–6 Aralık 2026 · Lütfi Kırdar Kongre Merkezi<br><em>Stand LA5-C</em></p><a class="down" href="#eserler">ESERLER ↓</a></header>
-<section class="bio"><h2>SANATÇI</h2><p>Aycenovic (d. 1980, İstanbul), Yıldız Teknik Üniversitesi mimarlık bölümü mezunudur. İFSAK fotoğrafçılık eğitiminin ardından New York&#x27;ta Parsons School of Design ve Center for Book Arts&#x27;ta mimarlık ve matbaacılık atölyelerine katılmıştır.</p><p>Üretimlerinde mimari sunum dilini sanatın özgür diliyle birleştiren sanatçı; karton, fotoğraf ve akrilik kullanarak oluşturduğu yüzeylerde sözcüklerin sanatsal gücünü ve kuşların şehirle kurduğu özgür ilişkiyi işler.</p><p>2026 yılında ITS Liquid Group ile Venedik ve Londra&#x27;daki çağdaş sanat sergilerine katılan Aycenovic, çalışmalarını İstanbul&#x27;da sürdürmektedir.</p></section>
-<section id="eserler"><h2>ESERLER</h2>
-<figure><img src="img/liberty-01.jpg" alt="LIBERTY 01" loading="lazy"><figcaption><b>LIBERTY 01</b>Karton üzeri akrilik - kaligrafi<br>145 × 145 cm</figcaption></figure>
-<figure><img src="img/liberty-02.jpg" alt="LIBERTY 02" loading="lazy"><figcaption><b>LIBERTY 02</b>Fotoğraf üzeri akrilik<br>125 × 70 cm</figcaption></figure>
-<figure><img src="img/liberty-03.jpg" alt="LIBERTY 03" loading="lazy"><figcaption><b>LIBERTY 03</b>Fotoğraf üzeri akrilik<br>126 × 40 cm</figcaption></figure>
-<figure><img src="img/liberty-04.jpg" alt="LIBERTY 04" loading="lazy"><figcaption><b>LIBERTY 04</b>Fotoğraf üzeri akrilik<br>60 × 60 cm</figcaption></figure>
-<figure><img src="img/liberty-05.jpg" alt="LIBERTY 05" loading="lazy"><figcaption><b>LIBERTY 05</b>Fotoğraf üzeri akrilik<br>60 × 60 cm</figcaption></figure>
-<figure><img src="img/liberty-06.jpg" alt="LIBERTY 06" loading="lazy"><figcaption><b>LIBERTY 06</b>Fotoğraf üzeri akrilik, 2026<br>60 × 60 cm</figcaption></figure>
-<figure><img src="img/liberty-07.jpg" alt="LIBERTY 07" loading="lazy"><figcaption><b>LIBERTY 07</b>Fotoğraf üzeri akrilik, 2026<br>60 × 60 cm</figcaption></figure>
-<figure><img src="img/liberty-08.jpg" alt="LIBERTY 08" loading="lazy"><figcaption><b>LIBERTY 08</b>Karton üzeri akrilik<br>50 × 50 cm</figcaption></figure>
-<figure><img src="img/liberty-09.jpg" alt="LIBERTY 09" loading="lazy"><figcaption><b>LIBERTY 09</b>Fotoğraf üzeri akrilik<br>50 × 50 cm</figcaption></figure>
-<figure><img src="img/bahar-01.jpg" alt="BAHAR 01" loading="lazy"><figcaption><b>BAHAR 01</b>Fotoğraf üzeri akrilik<br>50 × 50 cm</figcaption></figure>
-<figure><img src="img/bahar-02.jpg" alt="BAHAR 02" loading="lazy"><figcaption><b>BAHAR 02</b>Fotoğraf üzeri akrilik<br>50 × 50 cm</figcaption></figure>
-<figure><img src="img/bahar-03.jpg" alt="BAHAR 03" loading="lazy"><figcaption><b>BAHAR 03</b>Fotoğraf üzeri akrilik<br>50 × 50 cm</figcaption></figure>
-<figure><img src="img/tenderness-01.jpg" alt="TENDERNESS 01" loading="lazy"><figcaption><b>TENDERNESS 01</b>Fotoğraf üzeri akrilik - kaligrafi<br>91 × 40 cm</figcaption></figure>
-</section>
-<section class="links"><h2>İLETİŞİM</h2><a class="k" href="https://www.instagram.com/aycenovicstudio/">Instagram</a><a lang="en" href="https://www.aycenovic.com/">www.aycenovic.com</a><small><a href="mailto:info@aycenovic.com">info@aycenovic.com</a></small></section>
-<footer>AYCENOVIC<span class="dots"><i></i><i></i><i></i></span></footer></body></html>
+<main id="app"><noscript><p style="padding:40px 0;text-align:center">AYCENOVIC · instagram.com/aycenovicstudio · www.aycenovic.com</p></noscript></main>
+<nav class="tabs" aria-label="Menü"><div>
+<a href="#/" data-t=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11.5 12 5l8 6.5V19a1 1 0 0 1-1 1h-4.5v-5.5h-5V20H5a1 1 0 0 1-1-1z"/></svg><span>Ana sayfa</span></a><a href="#/eserler" data-t="eserler"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/></svg><span>Eserler</span></a><a href="#/sanatci" data-t="sanatci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.6-3.6 3.4-5.5 7-5.5s6.4 1.9 7 5.5"/></svg><span>Sanatçı</span></a><a href="#/iletisim" data-t="iletisim"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><rect x="3.5" y="6" width="17" height="12" rx="1.5"/><path d="m4 7 8 6.5L20 7"/></svg><span>İletişim</span></a>
+</div></nav>
+<script>
+const E=[{"k": "liberty-01", "ad": "LIBERTY 01", "seri": "LIBERTY", "teknik": "Karton üzeri akrilik - kaligrafi", "olcu": "145 × 145 cm"}, {"k": "liberty-02", "ad": "LIBERTY 02", "seri": "LIBERTY", "teknik": "Fotoğraf üzeri akrilik", "olcu": "125 × 70 cm"}, {"k": "liberty-03", "ad": "LIBERTY 03", "seri": "LIBERTY", "teknik": "Fotoğraf üzeri akrilik", "olcu": "126 × 40 cm"}, {"k": "liberty-04", "ad": "LIBERTY 04", "seri": "LIBERTY", "teknik": "Fotoğraf üzeri akrilik", "olcu": "60 × 60 cm"}, {"k": "liberty-05", "ad": "LIBERTY 05", "seri": "LIBERTY", "teknik": "Fotoğraf üzeri akrilik", "olcu": "60 × 60 cm"}, {"k": "liberty-06", "ad": "LIBERTY 06", "seri": "LIBERTY", "teknik": "Fotoğraf üzeri akrilik, 2026", "olcu": "60 × 60 cm"}, {"k": "liberty-07", "ad": "LIBERTY 07", "seri": "LIBERTY", "teknik": "Fotoğraf üzeri akrilik, 2026", "olcu": "60 × 60 cm"}, {"k": "liberty-08", "ad": "LIBERTY 08", "seri": "LIBERTY", "teknik": "Karton üzeri akrilik", "olcu": "50 × 50 cm"}, {"k": "liberty-09", "ad": "LIBERTY 09", "seri": "LIBERTY", "teknik": "Fotoğraf üzeri akrilik", "olcu": "50 × 50 cm"}, {"k": "bahar-01", "ad": "BAHAR 01", "seri": "BAHAR", "teknik": "Fotoğraf üzeri akrilik", "olcu": "50 × 50 cm"}, {"k": "bahar-02", "ad": "BAHAR 02", "seri": "BAHAR", "teknik": "Fotoğraf üzeri akrilik", "olcu": "50 × 50 cm"}, {"k": "bahar-03", "ad": "BAHAR 03", "seri": "BAHAR", "teknik": "Fotoğraf üzeri akrilik", "olcu": "50 × 50 cm"}, {"k": "tenderness-01", "ad": "TENDERNESS 01", "seri": "TENDERNESS", "teknik": "Fotoğraf üzeri akrilik - kaligrafi", "olcu": "91 × 40 cm"}], BIO=["Aycenovic (d. 1980, İstanbul), Yıldız Teknik Üniversitesi mimarlık bölümü mezunudur. İFSAK fotoğrafçılık eğitiminin ardından New York'ta Parsons School of Design ve Center for Book Arts'ta mimarlık ve matbaacılık atölyelerine katılmıştır.", "Üretimlerinde mimari sunum dilini sanatın özgür diliyle birleştiren sanatçı; karton, fotoğraf ve akrilik kullanarak oluşturduğu yüzeylerde sözcüklerin sanatsal gücünü ve kuşların şehirle kurduğu özgür ilişkiyi işler.", "2026 yılında ITS Liquid Group ile Venedik ve Londra'daki çağdaş sanat sergilerine katılan Aycenovic, çalışmalarını İstanbul'da sürdürmektedir."], INSTA="aycenovicstudio", SITE="www.aycenovic.com", MAIL="info@aycenovic.com";
+const $=s=>document.querySelector(s), app=$('#app');
+const I={
+ home:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11.5 12 5l8 6.5V19a1 1 0 0 1-1 1h-4.5v-5.5h-5V20H5a1 1 0 0 1-1-1z"/></svg>',
+ grid:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/></svg>',
+ user:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.6-3.6 3.4-5.5 7-5.5s6.400 1.900 7 5.500"/></svg>',
+ mail:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><rect x="3.500" y="6" width="17" height="12" rx="1.500"/><path d="m4 7 8 6.500L20 7"/></svg>',
+ insta:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="4" y="4" width="16" height="16" rx="4.500"/><circle cx="12" cy="12" r="3.700"/><circle cx="16.700" cy="7.300" r=".6" fill="currentColor"/></svg>',
+ web:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="8.500"/><path d="M3.500 12h17M12 3.500c2.600 2.400 3.800 5.200 3.800 8.500S14.600 18.100 12 20.500C9.400 18.100 8.200 15.300 8.200 12S9.400 5.900 12 3.500z"/></svg>',
+ back:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14.500 5.500 8 12l6.500 6.500"/></svg>',
+ pin:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><path d="M12 21s6.500-5.700 6.500-11a6.500 6.500 0 0 0-13 0C5.500 15.300 12 21 12 21z"/><circle cx="12" cy="10" r="2.300"/></svg>'
+};
+const DOTS='<span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>';
+const bar=(t,back)=>`<div class="bar">${back?`<button onclick="geri('${back}')" aria-label="Geri">${I.back}</button>`:'<span class="sp"></span>'}<h2>${t}</h2><span class="sp"></span></div>`;
+let filtre='TÜMÜ';
+window.geri=h=>{ if(history.length>1 && document.referrer.indexOf(location.host)<0 && sessionStorage.getItem('ic')) history.back(); else location.hash=h; };
+
+function home(){
+ const f=E[0];
+ return `<div class="view home">
+  <div class="logo">${DOTS}<h1>AYCENOVIC</h1><p>STUDIO</p></div>
+  <div class="fuar"><div class="st"><small>STAND</small><b>LA5-C</b></div>
+   <div class="tx"><b>DenizBank VII. IAAF İstanbul Sanat Fuarı</b>2–6 Aralık 2026 · Lütfi Kırdar Kongre Merkezi</div></div>
+  <a class="hero" href="#/eser/${f.k}"><img src="img/${f.k}.jpg" alt="${f.ad}" width="1100" height="1100">
+   <div class="row"><b>${f.ad}</b><span>${f.olcu}</span></div></a>
+  <nav class="menu">
+   <a class="pri" href="#/eserler"><span class="ic">${I.grid}</span><span class="tt"><b>Eserler</b><small>Fuardaki ${E.length} eser</small></span><span class="go">›</span></a>
+   <a href="#/sanatci"><span class="ic">${I.user}</span><span class="tt"><b>Sanatçı</b><small>Aycenovic hakkında</small></span><span class="go">›</span></a>
+   <a href="https://www.instagram.com/${INSTA}/" target="_blank" rel="noopener"><span class="ic">${I.insta}</span><span class="tt"><b>Instagram</b><small>@${INSTA}</small></span><span class="go">↗</span></a>
+   <a href="https://${SITE}/" target="_blank" rel="noopener"><span class="ic">${I.web}</span><span class="tt"><b>Web sitesi</b><small>${SITE}</small></span><span class="go">↗</span></a>
+  </nav></div>`;
+}
+function eserler(){
+ const seriler=['TÜMÜ',...new Set(E.map(x=>x.seri))];
+ const L=E.filter(x=>filtre==='TÜMÜ'||x.seri===filtre);
+ return `<div class="view">${bar('Eserler')}
+  <div class="chips" role="group" aria-label="Seri">${seriler.map(s=>`<button aria-pressed="${s===filtre}" onclick="sec('${s}')">${s}</button>`).join('')}</div>
+  <p class="say">${L.length} eser</p>
+  <div class="grid">${L.map(x=>`<a class="card" href="#/eser/${x.k}"><span class="im"><img src="img/t/${x.k}.jpg" alt="${x.ad}" loading="lazy"></span><b>${x.ad}</b><small>${x.olcu}</small></a>`).join('')}</div></div>`;
+}
+window.sec=s=>{filtre=s;ciz();};
+function eser(k){
+ const i=E.findIndex(x=>x.k===k); if(i<0) return eserler();
+ const x=E[i], p=E[i-1], n=E[i+1];
+ const konu=encodeURIComponent(x.ad+' hakkında bilgi');
+ return `<div class="view det">${bar(x.ad,'#/eserler')}
+  <div class="im" id="sw"><img src="img/${x.k}.jpg" alt="${x.ad}"></div>
+  <div class="info"><h3>${x.ad}</h3>
+   <dl><dt>Teknik</dt><dd>${x.teknik}</dd><dt>Ölçü</dt><dd>${x.olcu}</dd>${x.fiyat?`<dt>Fiyat</dt><dd>${x.fiyat}</dd>`:''}<dt>Fuar</dt><dd>Stand LA5-C</dd></dl>
+   <a class="btn k" href="mailto:${MAIL}?subject=${konu}">${I.mail} Bu eser için bilgi al</a></div>
+  <div class="nav"><button ${p?`onclick="location.hash='#/eser/${p.k}'"`:'disabled'}>‹ Önceki</button><span>${i+1} / ${E.length}</span><button ${n?`onclick="location.hash='#/eser/${n.k}'"`:'disabled'}>Sonraki ›</button></div></div>`;
+}
+function sanatci(){
+ return `<div class="view">${bar('Sanatçı')}<div class="txt"><div class="hd">${DOTS}<h3>AYCENOVIC</h3></div>${BIO.map(t=>`<p>${t}</p>`).join('')}</div>
+  <nav class="menu"><a class="pri" href="#/eserler"><span class="ic">${I.grid}</span><span class="tt"><b>Eserleri gör</b><small>Fuardaki ${E.length} eser</small></span><span class="go">›</span></a></nav></div>`;
+}
+function iletisim(){
+ return `<div class="view">${bar('İletişim')}<nav class="menu" style="margin-top:22px">
+   <a class="pri" href="https://www.instagram.com/${INSTA}/" target="_blank" rel="noopener"><span class="ic">${I.insta}</span><span class="tt"><b>Instagram</b><small>@${INSTA}</small></span><span class="go">↗</span></a>
+   <a href="https://${SITE}/" target="_blank" rel="noopener"><span class="ic">${I.web}</span><span class="tt"><b>Web sitesi</b><small>${SITE}</small></span><span class="go">↗</span></a>
+   <a href="mailto:${MAIL}"><span class="ic">${I.mail}</span><span class="tt"><b>E-posta</b><small>${MAIL}</small></span><span class="go">↗</span></a>
+   <a href="#/"><span class="ic">${I.pin}</span><span class="tt"><b>Stand LA5-C</b><small>IAAF İstanbul Sanat Fuarı · Lütfi Kırdar · 2–6 Aralık 2026</small></span></a>
+  </nav></div>`;
+}
+function ciz(){
+ const h=location.hash.replace(/^#\/?/,''), [a,b]=h.split('/');
+ app.innerHTML = a==='eserler'?eserler(): a==='eser'?eser(b): a==='sanatci'?sanatci(): a==='iletisim'?iletisim(): home();
+ const t = a==='eser'?'eserler':(a||'');
+ document.querySelectorAll('.tabs a').forEach(l=>{ l.getAttribute('data-t')===t ? l.setAttribute('aria-current','page') : l.removeAttribute('aria-current'); });
+ const sw=$('#sw');
+ if(sw){ let x0=null,y0=0;
+  sw.addEventListener('touchstart',ev=>{x0=ev.touches[0].clientX;y0=ev.touches[0].clientY;},{passive:true});
+  sw.addEventListener('touchend',ev=>{ if(x0===null) return; const dx=ev.changedTouches[0].clientX-x0, dy=ev.changedTouches[0].clientY-y0; x0=null;
+   if(Math.abs(dx)>55 && Math.abs(dx)>Math.abs(dy)*1.5){ const i=E.findIndex(q=>q.k===b), q=E[i+(dx<0?1:-1)]; if(q) location.hash='#/eser/'+q.k; } },{passive:true}); }
+}
+let son=location.hash;
+addEventListener('hashchange',()=>{ try{sessionStorage.setItem('ic','1')}catch(_){}; const yeni=location.hash; const liste=/^#\/eserler/.test(yeni)&&/^#\/eser\//.test(son); son=yeni; ciz(); if(!liste) scrollTo(0,0); });
+ciz();
+</script></body></html>

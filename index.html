@@ -142,9 +142,23 @@ a{text-decoration:none}
 #giris.ac .gt{letter-spacing:1.6em;text-indent:1.6em}
 #giris.ac .gs{letter-spacing:1.6em;text-indent:1.6em}
 html.gecti #giris{display:none}
-@media (prefers-reduced-motion:reduce){#giris,#giris *{transition-duration:.4s!important;transition-delay:0s!important;animation-duration:.01s!important;animation-delay:0s!important}}
+/* açılış bitince ana ekranın öğeleri sırayla girer: logo, stand kartı, vitrin, düğmeler, en son alt menü */
+html.gv .home>*:not(.menu), html.gv .home .menu>*{opacity:0}
+html.gv .tabs{transform:translateY(110%)}
+html.gv.gir .home>*:not(.menu), html.gv.gir .home .menu>*{animation:gir .8s cubic-bezier(.2,.7,.2,1) both}
+html.gv.gir .home>*:nth-child(1){animation-delay:.05s}
+html.gv.gir .home>*:nth-child(2){animation-delay:.3s}
+html.gv.gir .home>*:nth-child(3){animation-delay:.5s}
+html.gv.gir .home .menu>*:nth-child(1){animation-delay:.72s}
+html.gv.gir .home .menu>*:nth-child(2){animation-delay:.84s}
+html.gv.gir .home .menu>*:nth-child(3){animation-delay:.96s}
+html.gv.gir .home .menu>*:nth-child(4){animation-delay:1.08s}
+html.gv.gir .tabs{transform:none;transition:transform .8s cubic-bezier(.2,.7,.2,1) 1.1s}
+html.gv .view{animation:none}
+@keyframes gir{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){html.gv .home>*:not(.menu),html.gv .home .menu>*{opacity:1;animation:none!important}html.gv .tabs{transform:none}#giris,#giris *{transition-duration:.4s!important;transition-delay:0s!important;animation-duration:.01s!important;animation-delay:0s!important}}
 </style>
-<script>try{if(sessionStorage.getItem('giris'))document.documentElement.classList.add('gecti')}catch(_){}</script></head><body>
+<script>(function(){var d=document.documentElement,g=false;try{g=!!sessionStorage.getItem('giris')}catch(_){}d.classList.add(g?'gecti':'gv')})()</script></head><body>
 <div id="giris" aria-hidden="true"><span class="gd"><i></i><i></i><i></i></span><div class="gt">AYCENOVIC</div><div class="gs">STUDIO</div><span class="gl"><u></u><b></b></span></div>
 <main id="app"><noscript><p style="padding:40px 0;text-align:center">AYCENOVIC · instagram.com/aycenovicstudio · www.aycenovic.com</p></noscript></main>
 <nav class="tabs" aria-label="Menü"><div>
@@ -247,7 +261,11 @@ function ciz(){
 }
 // açılış: 2,3 sn hero olarak durur, sonra açılarak erir; dokununca hemen geçer. Oturumda bir kez.
 (function(){ const g=$('#giris'); if(!g || document.documentElement.classList.contains('gecti')) return;
- let bitti=false; const kapat=()=>{ if(bitti) return; bitti=true; g.classList.add('ac'); try{sessionStorage.setItem('giris','1')}catch(_){}; setTimeout(()=>g.remove(),1800); };
+ let bitti=false; const d=document.documentElement;
+ const kapat=()=>{ if(bitti) return; bitti=true; g.classList.add('ac'); try{sessionStorage.setItem('giris','1')}catch(_){};
+  setTimeout(()=>d.classList.add('gir'),1000);                 // hero erirken öğeler sırayla girer
+  setTimeout(()=>g.remove(),1800);
+  setTimeout(()=>d.classList.remove('gv','gir'),4600); };      // sonraki ekran geçişleri normal erime
  setTimeout(kapat,2300); g.addEventListener('click',kapat); })();
 let son=location.hash;
 addEventListener('hashchange',()=>{ try{sessionStorage.setItem('ic','1')}catch(_){}; const yeni=location.hash; const liste=/^#\/eserler/.test(yeni)&&/^#\/eser\//.test(son); son=yeni; ciz(); if(!liste) scrollTo(0,0); });
